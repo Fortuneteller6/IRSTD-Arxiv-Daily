@@ -575,6 +575,42 @@
       "authors": "Jiayi Zuo, Songwei Pei, Shuhuai Wang, Yifei Wu, Shangguang Wang",
       "url": "http://arxiv.org/abs/2611.25724",
       "code": null
+    },
+    "2612.11300": {
+      "id": "2612.11300",
+      "publish_date": "2026-12-07",
+      "title": "Saliency-Conditioned Nonlinear Representation Learning for Infrared Small Target Detection",
+      "first_author": "Yiming Zhu",
+      "authors": "Yiming Zhu, Jianuo Chen, Shuai Yuan, Yecheng Zhao, Meng Yang, Lang Wu, Guangmang Cui, Jufeng Zhao",
+      "url": "http://arxiv.org/abs/2612.11300",
+      "code": null
+    },
+    "2612.10663": {
+      "id": "2612.10663",
+      "publish_date": "2026-12-07",
+      "title": "Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection",
+      "first_author": "Xiang Zhou",
+      "authors": "Xiang Zhou, Ruojing Li, Yingqian Wang, Xin Zhang, Xinyi Ying, Huaiyu Chen, Jun Chen",
+      "url": "http://arxiv.org/abs/2612.10663",
+      "code": null
+    },
+    "2612.10532": {
+      "id": "2612.10532",
+      "publish_date": "2026-12-07",
+      "title": "Infrared Anti-Submarine Detection for Underwater Vehicles: A Realistic Benchmark and Methodology",
+      "first_author": "Guoyi Zhang",
+      "authors": "Guoyi Zhang, Yanjin Du, Zhengyao Zhao, Tongsu Zhang, Guangsheng Xu, Siyang Chen, Han Wang, Xiangpeng Xu, Xiaohu Zhang",
+      "url": "http://arxiv.org/abs/2612.10532",
+      "code": null
+    },
+    "2612.09646": {
+      "id": "2612.09646",
+      "publish_date": "2026-12-06",
+      "title": "FAINT: A Factor-Controlled Video Generator and Dataset for Infrared Small-Target Detection",
+      "first_author": "Hrishikesh Singh",
+      "authors": "Hrishikesh Singh, Aarti Sharma, Millie Pant",
+      "url": "http://arxiv.org/abs/2612.09646",
+      "code": null
     }
   }
 }
