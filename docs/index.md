@@ -2,15 +2,15 @@
 layout: default
 ---
 
-## Updated on 2026.12.08
+## Updated on 2026.12.09
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## IRSTD
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection**|Xiang Zhou et.al.|[2612.10663](http://arxiv.org/abs/2612.10663)|null|
 |**2026-12-07**|**Saliency-Conditioned Nonlinear Representation Learning for Infrared Small Target Detection**|Yiming Zhu et.al.|[2612.11300](http://arxiv.org/abs/2612.11300)|null|
-|**2026-12-07**|**Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection**|Xiang Zhou et.al.|[2612.10663](http://arxiv.org/abs/2612.10663)|null|
 |**2026-12-07**|**Infrared Anti-Submarine Detection for Underwater Vehicles: A Realistic Benchmark and Methodology**|Guoyi Zhang et.al.|[2612.10532](http://arxiv.org/abs/2612.10532)|null|
 |**2026-12-06**|**FAINT: A Factor-Controlled Video Generator and Dataset for Infrared Small-Target Detection**|Hrishikesh Singh et.al.|[2612.09646](http://arxiv.org/abs/2612.09646)|null|
 |**2026-11-19**|**Verifying Before Enhancing: Target Evidence Chain Verification for Infrared Small Target Detection**|Jiayi Zuo et.al.|[2611.25724](http://arxiv.org/abs/2611.25724)|null|
