@@ -2,15 +2,16 @@
 layout: default
 ---
 
-## Updated on 2026.12.23
+## Updated on 2026.12.24
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## IRSTD
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**Rethinking Domain-Incremental Learning for IRSTD: A Cross-Platform Domain-Variant Channel Decorrelation Method**|Yuji Wang et.al.|[2612.38237](http://arxiv.org/abs/2612.38237)|null|
+|**2026-12-22**|**IRST-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets**|Yimin Fu et.al.|[2612.16212](http://arxiv.org/abs/2612.16212)|[link](https://github.com/fuyimin96/IRSTD-Agent)|
 |**2026-12-11**|**Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection**|Xiang Zhou et.al.|[2612.10663](http://arxiv.org/abs/2612.10663)|null|
-|**2026-12-10**|**IRSTD-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets**|Yimin Fu et.al.|[2612.16212](http://arxiv.org/abs/2612.16212)|[link](https://github.com/fuyimin96/IRSTD-Agent)|
 |**2026-12-07**|**Saliency-Conditioned Nonlinear Representation Learning for Infrared Small Target Detection**|Yiming Zhu et.al.|[2612.11300](http://arxiv.org/abs/2612.11300)|null|
 |**2026-12-07**|**Infrared Anti-Submarine Detection for Underwater Vehicles: A Realistic Benchmark and Methodology**|Guoyi Zhang et.al.|[2612.10532](http://arxiv.org/abs/2612.10532)|null|
 |**2026-12-06**|**FAINT: A Factor-Controlled Video Generator and Dataset for Infrared Small-Target Detection**|Hrishikesh Singh et.al.|[2612.09646](http://arxiv.org/abs/2612.09646)|null|

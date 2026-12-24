@@ -614,12 +614,21 @@
     },
     "2612.16212": {
       "id": "2612.16212",
-      "publish_date": "2026-12-10",
-      "title": "IRSTD-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets",
+      "publish_date": "2026-12-22",
+      "title": "IRST-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets",
       "first_author": "Yimin Fu",
       "authors": "Yimin Fu, Songbo Wang, Baicheng Pan, Shangke Ouyang, Zhunga Liu, Michael K. Ng",
       "url": "http://arxiv.org/abs/2612.16212",
       "code": "https://github.com/fuyimin96/IRSTD-Agent"
+    },
+    "2612.38237": {
+      "id": "2612.38237",
+      "publish_date": "2026-12-23",
+      "title": "Rethinking Domain-Incremental Learning for IRSTD: A Cross-Platform Domain-Variant Channel Decorrelation Method",
+      "first_author": "Yuji Wang",
+      "authors": "Yuji Wang, Ruojing Li, Xiangqian Liu, Rixiang Ni, Zhengxing Long, Yan Zhang, Boyang Li, Hao Chang",
+      "url": "http://arxiv.org/abs/2612.38237",
+      "code": null
     }
   }
 }
