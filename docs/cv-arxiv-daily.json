@@ -629,6 +629,15 @@
       "authors": "Yuji Wang, Ruojing Li, Xiangqian Liu, Rixiang Ni, Zhengxing Long, Yan Zhang, Boyang Li, Hao Chang",
       "url": "http://arxiv.org/abs/2612.38237",
       "code": null
+    },
+    "2612.42811": {
+      "id": "2612.42811",
+      "publish_date": "2026-12-26",
+      "title": "Infrared Small Target Tracking under Arbitrary One-to-Many Separation",
+      "first_author": "Fei Feng",
+      "authors": "Fei Feng, Xiangbo Shu, Binqian Xu, Boyang Li, Weidong Sheng, Kehua Guo, Yimian Dai",
+      "url": "http://arxiv.org/abs/2612.42811",
+      "code": null
     }
   }
 }
