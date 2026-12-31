@@ -638,6 +638,15 @@
       "authors": "Fei Feng, Xiangbo Shu, Binqian Xu, Boyang Li, Weidong Sheng, Kehua Guo, Yimian Dai",
       "url": "http://arxiv.org/abs/2612.42811",
       "code": null
+    },
+    "2612.46534": {
+      "id": "2612.46534",
+      "publish_date": "2026-12-29",
+      "title": "Seeing the Unseen: Harnessing the Contextual Potential of SAM3 for Infrared Small Target Detection via Attribute Evidence",
+      "first_author": "Wen Guo",
+      "authors": "Wen Guo, Fulong Cai, Wuzhou Quan, Mingqiang Wei",
+      "url": "http://arxiv.org/abs/2612.46534",
+      "code": "https://github.com/museumsvictoria/spatial_audio_server"
     }
   }
 }
